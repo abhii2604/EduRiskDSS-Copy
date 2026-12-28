@@ -149,9 +149,9 @@ streamlit run dashboard/app.py
 ## Team Members
 
 - Abhinav Reddy Tirumala – Team Lead and Integration
-- Yash – Data Preparation and Model Development
-- Anshu – Dashboard and User Interface
-- Pankaj – Literature Review, Evaluation and Documentation
+- Yash David Bedekar  – Data Preparation and Model Development
+- Anshu Kumar Gatla – Dashboard and User Interface
+- Pankaj Kailas Kumawat – Literature Review, Evaluation and Documentation
 
 ## Academic Context
 
