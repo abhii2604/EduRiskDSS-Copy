@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+venv/
+.venv/
+env/
+venv.zip
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.env
+.env.*
+*.log
+student.zip

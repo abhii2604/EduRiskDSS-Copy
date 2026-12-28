@@ -1,0 +1,4 @@
+Strategy,At_Risk_Identified,Precision,Recall
+EduRiskDSS Random Forest,13.0,0.65,0.65
+G1-only ranking,14.0,0.7,0.7
+Random selection (1000 trials average),3.0149999999999997,0.15075,0.15075
