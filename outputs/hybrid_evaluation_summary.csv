@@ -1,0 +1,4 @@
+Strategy,At_Risk_Identified,Precision_Top20,Recall_Top20
+G1-only,14.24,0.712,0.712
+Hybrid,14.2,0.71,0.71
+Random Forest,13.32,0.666,0.666
